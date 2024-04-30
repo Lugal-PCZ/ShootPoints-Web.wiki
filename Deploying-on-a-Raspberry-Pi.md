@@ -53,5 +53,5 @@ Attach an LED to GPIO 26 and ground for an external indicator of whether or not 
 ![raspberry-pi-pinout](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/e075b902-f679-4207-a4bf-dff5109f3804)
 
 ## QR Code
-Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.
+Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.  
 ![QR Code](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/69b25964-f6db-41de-b542-6c30638db5ce)
