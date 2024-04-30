@@ -23,3 +23,6 @@ ShootPoints-Web has been used on Raspberry Pi 2 Model B computers on excavations
 1. Under the OS Customisation “Services” tab enable SSH with password authentication.
 ![Enable ssh](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/405cd2fe-0fea-4add-bdcc-1ff1c6313194)
 1. Save the customizations and then write the image to the microSSD, accepting the fact that any existing data on the storage medium will be lost, and entering your password when prompted.
+
+# Install ShootPoints-Web
+1. Connect the Raspberry Pi to your local network with ethernet and power it on. (Models without an ethernet port will need a USB to ethernet adapter.)
