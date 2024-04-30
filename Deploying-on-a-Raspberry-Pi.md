@@ -42,12 +42,16 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 
 # Next Steps
 
-## Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total station’s serial cable.
+## USB-to-Serial Adapter
+Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total station’s serial cable.
 
-## 3D print an enclosure for your Raspberry Pi. (*3D model forthcoming.*)
+## Enclosure
+3D print an enclosure for your Raspberry Pi. (*3D model forthcoming.*)
 
-## Attach an LED to GPIO 26 and ground for an external indicator of whether or not the Raspberry Pi is running.
+## Status LED
+Attach an LED to GPIO 26 and ground for an external indicator of whether or not the Raspberry Pi is running.  
 ![raspberry-pi-pinout](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/e075b902-f679-4207-a4bf-dff5109f3804)
 
-## Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.
+## QR Code
+Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.
 ![QR Code](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/69b25964-f6db-41de-b542-6c30638db5ce)
