@@ -17,7 +17,8 @@ ShootPoints-Web has been used on Raspberry Pi 2 Model B computers on excavations
 1. Choose the storage medium (i.e., the microSD card that you will install in the Raspberry Pi).
 ![Choose Storage Medium](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/730e2c2f-e884-44e8-9b4e-8093e87a9cd2)
 1. You *will* use OS customisation, so click the “Edit Settings” button.
-![Edit OS customisation settings](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/43b02621-2335-490e-a0bc-bfcd6b2892e3)
-1. Under the OS Customisation “General” tab set the hostname, username, and password all to “shoot points.”
-
-
+![Edit OS customisation settings](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/996f3076-e54e-425a-a2ee-65e0551d2c99)
+1. Under the OS Customisation “General” tab set the hostname, username, and password all to “shootpoints.”
+![Set hostname, username, and pw](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/0133d17f-40dd-418f-8b88-dc471cb1ae16)
+1. Under the OS Customisation “Services” tab enable SSH with password authentication.
+![Enable ssh ](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/528ca989-bd75-4772-afe9-2c1c72bec3c1)
