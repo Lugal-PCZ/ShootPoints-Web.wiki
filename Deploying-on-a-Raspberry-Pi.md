@@ -4,6 +4,9 @@
 # Which Models are Supported?
 ShootPoints-Web has been used on Raspberry Pi 2 Model B computers on excavations in Iraq. Because of its good balance of small size, reasonable speed, low power consumption, full-sized USB port, and built-in Wi-Fi, I prefer deploying on the [Raspberry Pi 3 Model A+](https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/), but it will run equally well on any currently-produced model.
 
+# What Do These Instructions Do?
+The procedure documented below will install the latest version of Raspbian OS onto your device, configure it to create a Wi-Fi network called “shootpoints,” and set ShootPoints-Web to run at startup. This effectively will turn your Raspberry Pi into a headless data collector for use in the field.
+
 ***
 
 # Install Rasbian
@@ -25,4 +28,26 @@ ShootPoints-Web has been used on Raspberry Pi 2 Model B computers on excavations
 1. Save the customizations and then write the image to the microSSD, accepting the fact that any existing data on the storage medium will be lost, and entering your password when prompted.
 
 # Install ShootPoints-Web
+1. (*optional*) Connect the Raspberry Pi to an external monitor with HDMI.
 1. Connect the Raspberry Pi to your local network with ethernet and power it on. (Models without an ethernet port will need a USB to ethernet adapter.)
+1. Wait a few minutes for the device to fully configure itself. If it’s connected to a monitor you can wait until the login prompt appears.
+1. Use ssh to connect to the Raspberry Pi from another computer on the same network. (Window users may need to install [Putty](https://www.putty.org) first.)  
+`ssh shootpoints@shootpoints.local`
+1. Run the installation script.  
+`curl -s https://raw.githubusercontent.com/Lugal-PCZ/shootpoints-web-rpi-installer/main/install-shootpoints-web.sh | bash`
+1. Shut down the Raspberry Pi.  
+`sudo shutdown -h now`
+
+***
+
+# Next Steps
+
+## Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total station’s serial cable.
+
+## 3D print an enclosure for your Raspberry Pi. (*3D model forthcoming.*)
+
+## Attach an LED to GPIO 26 and ground for an external indicator of whether or not the Raspberry Pi is running.
+![raspberry-pi-pinout](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/e075b902-f679-4207-a4bf-dff5109f3804)
+
+## Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.
+![QR Code](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/69b25964-f6db-41de-b542-6c30638db5ce)
