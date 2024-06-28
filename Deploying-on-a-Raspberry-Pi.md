@@ -46,7 +46,7 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total station’s serial cable.
 
 ## Enclosure
-3D print an enclosure for your Raspberry Pi. (*3D model forthcoming.*)
+[3D print an enclosure for your Raspberry Pi.](https://github.com/Lugal-PCZ/ShootPoints-Web/wiki/Raspberry-Pi-Enclosure)
 
 ## Status LED
 Attach an LED to GPIO 26 and ground for an external indicator of whether or not the Raspberry Pi is running.  
