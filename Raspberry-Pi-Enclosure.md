@@ -7,7 +7,5 @@ STL files and materials are provided here for 3D printing and assembling an encl
 * Threaded inserts
 * Screws
 * 5mm magnets
-
-**Optional**
-* White LED
-* 300 µΩ resistor
+* (_optional_) White LED
+* (_optional_) 300 µΩ resistor
