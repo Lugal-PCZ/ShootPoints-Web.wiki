@@ -42,7 +42,7 @@ Instead of simply trusting that the Raspberry Pi is powered on, you can install 
 4. Fix female GPIO connectors to the free ends of the wires.
 5. Connect the LED’s anode to GPIO pin 26, and its cathode to an open ground pin.
 ![raspberry-pi-pinout](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/c07d815c-2956-40a6-b1e8-1713175548eb)
-6. Drill a hole through the enclosure top in the middle of the short empty tube on its inside face.
+6. Drill a small hole through the enclosure top in the middle of the short empty tube on its inside face.
 7. Press the LED into the tube and seal it in place with hot melt glue or similar.
 
 ### QR Code
