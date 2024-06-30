@@ -48,10 +48,6 @@ Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total st
 ## Enclosure
 [3D print an enclosure for your Raspberry Pi.](https://github.com/Lugal-PCZ/ShootPoints-Web/wiki/Raspberry-Pi-Enclosure)
 
-## Status LED
-Attach an LED to GPIO 26 and ground for an external indicator of whether or not the Raspberry Pi is running.  
-![raspberry-pi-pinout](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/c07d815c-2956-40a6-b1e8-1713175548eb)
-
 ## QR Code
 Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.  
 ![QR Code](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/69b25964-f6db-41de-b542-6c30638db5ce)
