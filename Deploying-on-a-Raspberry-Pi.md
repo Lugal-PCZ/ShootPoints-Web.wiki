@@ -43,7 +43,7 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 # Next Steps
 
 ## USB-to-Serial Adapter
-Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total station’s serial cable.
+Plug a USB-to-serial adapter into the Raspberry Pi to connect it to the total station’s serial cable. For my Topcon total station, I use [this USB to hirose cable](https://www.amazon.com/gp/product/B077PSML8J).
 
 ## Enclosure
 [3D print an enclosure for your Raspberry Pi.](https://github.com/Lugal-PCZ/ShootPoints-Web/wiki/Raspberry-Pi-Enclosure)
