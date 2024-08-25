@@ -21,8 +21,8 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 ![Choose Storage Medium](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/730e2c2f-e884-44e8-9b4e-8093e87a9cd2)
 1. You *will* use OS customisation, so click the “Edit Settings” button.
 ![Edit OS customisation settings](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/996f3076-e54e-425a-a2ee-65e0551d2c99)
-1. Under the OS Customisation “General” tab set the hostname, username, and password all to “shootpoints.”
-![Set hostname, username, and pw](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/0133d17f-40dd-418f-8b88-dc471cb1ae16)
+1. Under the OS Customisation “General” tab set the hostname, username, and password all to “shootpoints” and set your locale.
+![OS Customization Settings](https://github.com/user-attachments/assets/7ef206a6-3247-42ca-b7d2-44e0fc57b98f)
 1. Under the OS Customisation “Services” tab enable SSH with password authentication.
 ![Enable ssh](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/405cd2fe-0fea-4add-bdcc-1ff1c6313194)
 1. Save the customizations and then write the image to the microSSD, accepting the fact that any existing data on the storage medium will be lost, and entering your password when prompted.
