@@ -48,5 +48,5 @@ Instead of simply trusting that the Raspberry Pi is powered on, you can install 
 ### QR Code
 Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.  
 ![QR Code](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/69b25964-f6db-41de-b542-6c30638db5ce)
-
+![QR Code](https://github.com/user-attachments/assets/b876f5f0-d17b-4918-bb52-981a34e77af4)
 
