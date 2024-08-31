@@ -38,6 +38,21 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 1. Shut down the Raspberry Pi.  
 `sudo shutdown -h now`
 
+## Fix WiFi Hotspot on Raspberry Pi 2
+Raspberry Pi 2 devices don’t have built-in WiFi, so they need a USB WiFi adapter to set up the shootpoints hotspot. For some unknown reason, though, the instructions above leave it without a valid IP address on its wireless interface. So to fix this and enable the WiFi hotspot on these older devices, follow these steps:
+1. Connect to the Rasbperry Pi with ssh, as above.
+1. Type `sudo /etc/network/interfaces`.
+1. Enter the following, then type ctrl-X and then y to exit nano and save your changes, and `sudo shutdown -h now` to shut down the device.
+```
+auto wlan0
+iface wlan0 inet static
+  address 192.168.111.1
+  netmask 255.255.255.0
+  gateway 192.168.111.1
+  broadcast 192.168.111.255
+  dns-nameservers 192.168.111.1
+```
+
 ***
 
 # Next Steps
