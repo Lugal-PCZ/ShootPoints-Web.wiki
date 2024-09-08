@@ -4,11 +4,11 @@ A materials list and STL files are provided here for 3D printing and assembling 
 
 # Materials
 * [Raspberry Pi 3 Model A+](https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/)
-* [Panel-mount USB type A extension cable](https://www.amazon.com/gp/product/B07C87FYLY)
-* [Panel-mount micro-USB extension cable](https://www.amazon.com/gp/product/B07BK4WZV9)
+* [14 × 14 × 8mm heatsink](https://www.adafruit.com/product/3083)
+* [Panel-mount USB type A extension cable](https://www.adafruit.com/product/908)
+* [Panel-mount micro-USB extension cable](https://www.adafruit.com/product/3258)
 * [Threaded inserts, Brass, M3 × 0.5mm](https://www.mcmaster.com/94459A130/)
 * [Screws, M3 × 0.5mm Thread, 10mm Long](https://www.mcmaster.com/91698A306/)
-* [14 × 14 × 7mm heatsink](https://www.amazon.com/gp/product/B0CFKHNTDV)
 * [5mm magnets](https://www.amazon.com/gp/product/B09SLJ1TPT)
 * (_optional_) White LED
 * (_optional_) 100Ω resistor
