@@ -17,7 +17,7 @@ A materials list and STL files are provided here for 3D printing and assembling 
 # STL Files and 3D Printing Settings
 Download the STL files from [Thingiverse](https://www.thingiverse.com/thing:6678087).
 
-Recommended print settings are 3 layer thick walls and 15% cubic infill, with either PLA or PETG. PLA tends to warp in the hot sun, so you may need to tape the two halves together, so for that reason PETG is recommended. Supports are recommended around the power and data ports of the enclosure base, as well as under the hook if it’s printed flat.
+Recommended print settings are 3 layer thick walls and 15% honeycomb infill, with either PLA or PETG. PLA tends to warp in the hot sun, so you may need to tape the two halves together, so for that reason PETG is recommended. Supports are recommended around the power and data ports of the enclosure base, as well as under the hook if it’s printed flat.
 
 # Assembly
 1. Attach the USB cables to the enclosure bottom with the screws provided.
