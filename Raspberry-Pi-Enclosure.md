@@ -36,14 +36,14 @@ Recommended print settings are 3 layer thick walls and 15% honeycomb infill, wit
 
 ### Optional Status LED
 Instead of simply trusting that the Raspberry Pi is powered on, you can install an LED through the enclosure top to show its status.
-1. Solder one of the legs of the LED to the 100Ω resistor.
+1. Solder one of the legs of the LED to the 100Ω resistor (it doesn’t matter which leg).
 2. Solder the other leg of the LED and the free end of the resistor to 10cm wires.
-3. Insulate the LED legs with heatshrink tubing or tape so that they don’t short circuit.
-4. Fix female GPIO connectors to the free ends of the wires.
+3. Insulate the LED legs with heatshrink tubing so that they don’t short circuit.
+4. Attach female GPIO connectors to the free ends of the wires.
 5. Connect the LED’s anode to GPIO pin 26, and its cathode to an open ground pin.
 ![raspberry-pi-pinout](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/c07d815c-2956-40a6-b1e8-1713175548eb)
 6. Drill a small hole through the enclosure top in the middle of the short empty tube on its inside face.
-7. Press the LED into the tube and seal it in place with hot melt glue or similar.
+7. Press the LED into the tube and glue to keep it in place and seal the hole.
 
 ### QR Code
 Print out this QR code and affix it to the Raspberry Pi enclosure so that your field crew can easily connect to ShootPoints-Web and use the software.  
