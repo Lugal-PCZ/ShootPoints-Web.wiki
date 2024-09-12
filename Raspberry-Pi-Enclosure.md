@@ -3,7 +3,7 @@ A materials list and STL files are provided here for 3D printing and assembling 
 ![Raspberry Pi enclosure mounted on a tripod](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/2b77f790-6438-4181-afdd-386d7b04dd9c)
 
 # Materials
-* [Raspberry Pi 3 Model A+](https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/)
+* [Raspberry Pi 3 Model A+](https://www.adafruit.com/product/4027)
 * [14 × 14 × 8mm heatsink](https://www.adafruit.com/product/3083)
 * [Panel-mount USB type A extension cable](https://www.adafruit.com/product/908)
 * [Panel-mount micro-USB extension cable](https://www.adafruit.com/product/3258)
