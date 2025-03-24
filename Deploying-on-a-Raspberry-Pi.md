@@ -32,7 +32,8 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 1. Connect the Raspberry Pi to your local network with ethernet and power it on. (Models without an ethernet port will need a USB to ethernet adapter.)
 1. Wait a few minutes for the device to fully configure itself. If it’s connected to a monitor you can wait until the login prompt appears.
 1. Use ssh to connect to the Raspberry Pi from another computer on the same network. (Window users may need to install [Putty](https://www.putty.org) first.)  
-`ssh shootpoints@shootpoints.local`
+`ssh shootpoints@shootpoints.local`  
+Note: depending on your network configuration, you may have to connect to the Raspberry Pi with its IP address instead of shootpoints.local.
 1. Run the installation script.  
 `curl -s https://raw.githubusercontent.com/Lugal-PCZ/shootpoints-web-rpi-installer/main/install-shootpoints-web.sh | bash`
 1. Shut down the Raspberry Pi.  
