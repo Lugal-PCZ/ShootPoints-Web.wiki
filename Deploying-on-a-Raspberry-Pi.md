@@ -15,8 +15,8 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 ![Choose Device](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/4f3b3667-6255-43a7-afbd-ce427fd168e9)
 1. Click the “Choose OS’ button and then “Raspberry Pi OS (other).”  
 ![Choose OS](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/aef4d7b2-abb7-49f6-94b4-44f66a8a23f5)
-1. Select the appropriate *Lite* version of the Raspberry Pi OS. (For a Raspberry Pi 3 Model A+ this is “Raspberry Pi OS (Legacy, 64-bit) Lite.”)  
-![Choose RPi OS Lite](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/53cecb75-284b-455a-a692-1640b241fa60)
+1. Select the appropriate *Lite* version of the Raspberry Pi OS based on Debian Bookworm. (For a Raspberry Pi 3 Model A+ this is “Raspberry Pi OS Lite (64-bit).”)  
+![Choose RPi OS Lite](https://github.com/user-attachments/assets/b15a7549-3306-4ad4-a0af-9a6d1e83caf5)
 1. Choose the storage medium (i.e., the microSD card that you will install in the Raspberry Pi).  
 ![Choose Storage Medium](https://github.com/Lugal-PCZ/ShootPoints-Web/assets/12862907/730e2c2f-e884-44e8-9b4e-8093e87a9cd2)
 1. You *will* use OS customisation, so click the “Edit Settings” button.  
@@ -36,23 +36,11 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 Note: depending on your network configuration, you may have to connect to the Raspberry Pi with its IP address instead of shootpoints.local.
 1. Run the installation script.  
 `curl -s https://raw.githubusercontent.com/Lugal-PCZ/shootpoints-web-rpi-installer/main/install-shootpoints-web.sh | bash`
-1. Shut down the Raspberry Pi.  
-`sudo shutdown -h now`
-
-## Fix the WiFi Hotspot on Raspberry Pi 2
-Raspberry Pi 2 devices don’t have built-in WiFi, so they need a USB WiFi adapter to set up the shootpoints hotspot. For some unknown reason, though, the instructions above leave it without a valid IP address on its wireless interface. So to fix this and enable the WiFi hotspot on these older devices, follow these steps:
-1. Connect to the Rasbperry Pi with ssh, as above.
-1. Type `sudo /etc/network/interfaces`.
-1. Enter the following, then type ctrl-X and then y to exit nano and save your changes, and `sudo shutdown -h now` to shut down the device.
-```
-auto wlan0
-iface wlan0 inet static
-  address 192.168.111.1
-  netmask 255.255.255.0
-  gateway 192.168.111.1
-  broadcast 192.168.111.255
-  dns-nameservers 192.168.111.1
-```
+1. Restart the Raspberry Pi  
+`sudo reboot`  
+-OR-
+shut it down.  
+`sudo shutdown -h now`  
 
 ***
 
