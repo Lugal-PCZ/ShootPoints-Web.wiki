@@ -38,7 +38,7 @@ Note: depending on your network configuration, you may have to connect to the Ra
 `curl -s https://raw.githubusercontent.com/Lugal-PCZ/shootpoints-web-rpi-installer/main/install-shootpoints-web.sh | bash`
 1. Restart the Raspberry Pi  
 `sudo reboot`  
--OR-
+-OR-  
 shut it down.  
 `sudo shutdown -h now`  
 
