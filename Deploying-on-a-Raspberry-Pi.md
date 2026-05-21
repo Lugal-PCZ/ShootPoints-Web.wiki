@@ -33,7 +33,8 @@ The procedure documented below will turn your Raspberry Pi into a headless data 
 1. Wait a few minutes for the device to fully configure itself. If it’s connected to a monitor you can wait until the login prompt appears.
 1. Use ssh to connect to the Raspberry Pi from another computer on the same network. (Window users may need to install [Putty](https://www.putty.org) first.)  
 `ssh shootpoints@shootpoints.local`  
-Note: depending on your network configuration, you may have to connect to the Raspberry Pi with its IP address instead of shootpoints.local.
+Note 1: depending on your network configuration, you may have to connect to the Raspberry Pi with its IP address instead of shootpoints.local.  
+Note 2: the password will be what you configured when flashing the SSD (probably “shootpoints”).
 1. Run the installation script.  
 `curl -s https://raw.githubusercontent.com/Lugal-PCZ/shootpoints-web-rpi-installer/main/install-shootpoints-web.sh | bash`
 1. Restart the Raspberry Pi  
